@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Waldiansah Simanjuntak — Profil</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <nav>
+  <button id="darkModeToggle" class="dark-mode-btn">🌙</button>
+</nav>
+      <a href="#beranda" class="nav-logo">Waldiansah Simanjuntak</a>
+      <ul class="nav-tautan">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <a href="#kontak" class="tombol-sewa">Contact</a>
+      <button class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+
+    <div class="nav-overlay" id="navOverlay">
+      <a href="#beranda" onclick="tutupNav()">Beranda</a>
+      <a href="#tentang" onclick="tutupNav()">Tentang</a>
+      <a href="#kontak" onclick="tutupNav()">Kontak</a>
+    </div>
+
+    <section id="beranda">
+      <div>
+        <h1 class="hero-nama">
+          waldiansah
+          <br />
+          <span>simanjuntak</span>
+        </h1>
+        <p class="hero-jabatan">Mahasiswa Sistem Informasi</p>
+        <p class="hero-bio">
+          Halo saya Waldiansah Simanjuntak. Silakan hubungi saya melalui Instagram atau WhatsApp
+          untuk kerja sama, bisnis, atau kolaborasi.
+        </p>
+        <div class="hero-tombol">
+          <a href="https://www.instagram.com/waldi_smj?igsh=Y285cTMzYnl1NGJ1" class="tombol-utama">
+            Instagram
+          </a>
+          <a href="https://wa.me/qr/LXXDWBPH4G5DE1" class="tombol-garis">WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="tentang">
+      <div class="tentang-grid">
+        <div class="tentang-foto">
+          <img src="foto.jpeg" alt="waldiansah simanjuntak" />
+          <div class="tentang-label-foto">📍 Indonesia</div>
+        </div>
+        <div>
+          <div class="label-seksi">✦ Tentang Saya</div>
+          <h2 class="judul-seksi">waldiansah simanjuntak</h2>
+          <p>
+            Saya, waldiansah Simanjuntak, adalah mahasiswa Sistem Informasi di Universitas
+            Muhammadiyah Sumatera Utara. Saya memiliki minat yang besar dalam pengembangan aplikasi,
+            manajemen data, dan pemecahan masalah berbasis teknologi. Saya berkomitmen untuk terus
+            mengembangkan keterampilan teknis dan profesional melalui proyek akademik, organisasi,
+            dan pengalaman praktis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="keahlian">
+      <div class="label-seksi">✦ Keahlian Saya</div>
+      <div class="grid-keahlian">
+        <div class="kartu-keahlian" onclick="toggleProgress(this)">
+          <div class="nama-keahlian">HTML5</div>
+          <div class="deskripsi-keahlian">Markup & Struktur Web</div>
+          <div class="progress-bar"><div class="progress-fill" style="--fill: 95%"></div></div>
+        </div>
+
+        </div>
+        <div class="kartu-keahlian" onclick="toggleProgress(this)">
+          <div class="nama-keahlian">JavaScript</div>
+          <div class="deskripsi-keahlian">Interaktivitas Web</div>
+          <div class="progress-bar"><div class="progress-fill" style="--fill: 85%"></div></div>
+        </div>
+        <div class="kartu-keahlian" onclick="toggleProgress(this)">
+          <div class="nama-keahlian">Git & GitHub</div>
+          <div class="deskripsi-keahlian">Version Control</div>
+          <div class="progress-bar"><div class="progress-fill" style="--fill: 80%"></div></div>
+        </div>
+        <div class="kartu-keahlian" onclick="toggleProgress(this)">
+          <div class="nama-keahlian">React</div>
+          <div class="deskripsi-keahlian">UI & SPA</div>
+          <div class="progress-bar"><div class="progress-fill" style="--fill: 75%"></div></div>
+        </div>
+      
+      </div>
+    </section>
+
+    <!-- ========================
+     SECTION PROYEK
+======================== -->
+    <section id="proyek">
+      <div class="label-seksi">✦ Proyek Saya</div>
+      <div class="grid-proyek">
+        <div class="kartu-proyek" onclick="toggleSplit(this)">
+          <div class="proyek-judul">Website Portfolio Pribadi</div>
+          <div class="proyek-detail">
+            <p>
+              <strong>Deskripsi:</strong>
+              Situs menampilkan profil, keahlian, dan proyek yang pernah dikerjakan.
+            </p>
+            <p>
+              <strong>Alasan unggulan:</strong>
+              Menunjukkan kemampuan HTML, CSS, dan dasar JavaScript.
+            </p>
+          </div>
+        <div class="kartu-proyek" onclick="toggleSplit(this)">
+          <div class="proyek-judul">Website penjualan spart part motor</div>
+          <div class="proyek-detail">
+            <p>
+              <strong>Deskripsi:</strong>
+              Halaman menampilkan produk, harga, dan tombol “Beli” (simulasi).
+            </p>
+            <p>
+              <strong>Alasan unggulan:</strong>
+              Menunjukkan pemahaman dasar e-commerce dan layout profesional.
+            </p>
+          </div>
+        </div>
+        <div class="kartu-proyek" onclick="toggleSplit(this)">
+          <div class="proyek-judul">Aplikasi Kalkulator Online</div>
+          <div class="proyek-detail">
+            <p>
+              <strong>Deskripsi:</strong>
+              Kalkulator sederhana berbasis web untuk operasi dasar matematika.
+            </p>
+            <p>
+              <strong>Alasan unggulan:</strong>
+              Menunjukkan kemampuan logika pemrograman dan interaktivitas.
+            </p>
+          </div>
+        </div>
+
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <div class="kontak-bungkus">
+        <div class="label-seksi">✦ Hubungi Saya</div>
+        <h2 class="judul-seksi">Kontak waldiansah simanjuntak</h2>
+        <p>
+          Untuk kerja sama, bisnis, atau pertanyaan silakan hubungi saya melalui Instagram atau
+          WhatsApp.
+        </p>
+        <div>
+          <a href="https://www.instagram.com/waldi_smj?igsh=Y285cTMzYnl1NGJ1" class="tautan-media">
+            📷 Instagram
+          </a>
+          <a href="https://wa.me/qr/LXXDWBPH4G5DE1" class="tautan-media">💬 WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>© 2026 Waldiansah Simanjuntak. All rights reserved.</footer>
+
+    <script>
+      const hamburger = document.getElementById('hamburger');
+      const navOverlay = document.getElementById('navOverlay');
+
+      hamburger.addEventListener('click', () => {
+        navOverlay.classList.toggle('buka');
+      });
+      function tutupNav() {
+        navOverlay.classList.remove('buka');
+      }
+
+      function toggleProgress(card) {
+        const fill = card.querySelector('.progress-fill');
+        if (fill.style.width === fill.style.getPropertyValue('--fill')) fill.style.width = '0%';
+        else fill.style.width = fill.style.getPropertyValue('--fill');
+      }
+
+      /* Toggle kartu proyek terbuka/robek */
+      function toggleSplit(card) {
+        card.classList.toggle('terbuka');
+      }
+    </script>
+    <script>
+  // kode kamu yang lama
+
+  const darkToggle = document.getElementById('darkModeToggle');
+
+  darkToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+
+    if (document.body.classList.contains('dark')) {
+      localStorage.setItem('theme', 'dark');
+      darkToggle.textContent = '☀️';
+    } else {
+      localStorage.setItem('theme', 'light');
+      darkToggle.textContent = '🌙';
+    }
+  });
+
+  if (localStorage.getItem('theme') === 'dark') {
+    document.body.classList.add('dark');
+    darkToggle.textContent = '☀️';
+  }
+</script>
+  </body>
+</html>
